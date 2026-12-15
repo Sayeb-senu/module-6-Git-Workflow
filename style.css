@@ -1,0 +1,5 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; line-height: 1.6; color: #1f2937; background: #f8fafc; }
+.container { width: min(900px, 92%); margin: 4rem auto; padding: 2rem; background: white; border-radius: 14px; box-shadow: 0 8px 24px rgba(15, 23, 42, .08); }
+h1 { color: #2563eb; }
+section { margin-top: 2rem; padding: 1.25rem; background: #eff6ff; border-left: 4px solid #2563eb; border-radius: 8px; }
