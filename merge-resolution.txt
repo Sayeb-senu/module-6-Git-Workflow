@@ -1,3 +1,0 @@
-Merge conflict resolution notes
-
-Both independently added homepage contributions were preserved in the merge result.
